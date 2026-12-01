@@ -9,17 +9,17 @@ importers:
   .:
     dependencies:
       '@backtickjs/bundler':
-        specifier: 0.8.0
-        version: 0.8.0(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(typescript@6.0.3)
       '@backtickjs/core':
-        specifier: 0.8.0
-        version: 0.8.0(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(typescript@6.0.3)
       '@backtickjs/jsx-solid':
-        specifier: 0.8.0
-        version: 0.8.0(solid-js@1.9.17)(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(solid-js@1.9.17)(typescript@6.0.3)
       '@backtickjs/node-plugin':
-        specifier: 0.8.0
-        version: 0.8.0(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(typescript@6.0.3)
       '@hono/node-server':
         specifier: ^2.1.4
         version: 2.1.9(hono@4.13.19)
@@ -43,14 +43,14 @@ importers:
         version: 6.0.3
     devDependencies:
       '@backtickjs/prettier-plugin':
-        specifier: 0.8.0
-        version: 0.8.0(prettier@3.10.1)(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(prettier@3.10.1)(typescript@6.0.3)
       '@backtickjs/tsc':
-        specifier: 0.8.0
-        version: 0.8.0(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(typescript@6.0.3)
       '@backtickjs/tspatch-plugin':
-        specifier: 0.8.0
-        version: 0.8.0(ts-patch@4.0.1)(typescript@6.0.3)
+        specifier: 0.11.0
+        version: 0.11.0(ts-patch@4.0.1)(typescript@6.0.3)
       '@playwright/test':
         specifier: 1.64.1
         version: 1.64.1
@@ -150,55 +150,55 @@ packages:
     resolution: {integrity: sha512-UjI/dKmwJwT9pOszJitq2G6EObZPnsZUfdCr92z2TlF3EZK9J3EdfOKUrCzHl6wFthbzwhzl1Soc/UIwxRiq6w==}
     engines: {node: '>=6.9.0'}
 
-  '@backtickjs/bundler@0.8.0':
-    resolution: {integrity: sha512-410zQJynSF+o5FORGQFEuv2S9L+1BklRNxA7CZLV9XNc1582Pk8iW1+Ynnqx7l8LL2BIVafDoKkrnb4WcCon4A==}
+  '@backtickjs/bundler@0.11.0':
+    resolution: {integrity: sha512-Bh73EInfdH0u4T4AMR+5YZfaVfpxm5BuSMaK4c00v5eWjXOsp9bJuoDI724iDS1gq13caefrlPTxrXMX3j+bFA==}
 
-  '@backtickjs/compiler@0.8.0':
-    resolution: {integrity: sha512-OQBxnp6d4ZjtZKjocCp8WFEmCWRjBmISy4629lYCTwwbYSacKKg1zj3kVa7KkEIkQZ5epkKri8lzNlBYV/Bqjw==}
+  '@backtickjs/compiler@0.11.0':
+    resolution: {integrity: sha512-//TVEsKuFXpC/1aekQckwsBFrLjXs3PUW4yvVefzVv2krXSBCJoNhp6qb4FNUXFKZ8rCIGfkM/Z6UfsgaLY0Dg==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/core@0.8.0':
-    resolution: {integrity: sha512-KaN7rhw/+/k9kH8Lri/mAGwy7MgMqbu3YODV0rQdWuAQN3GImK+K4Kx8dEx8rrzH9FAeEjLbQ/AIsMiAyd8OPQ==}
+  '@backtickjs/core@0.11.0':
+    resolution: {integrity: sha512-ZdJzaf3Xndbrl/Fs3LT2z97tXEfLPqWQ1Jh9WQKtxAGuUJl3ZmdPwO1Lp/yk/KtLRu22hz5YUseSGH9n3mqYcg==}
     hasBin: true
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/jsx-solid@0.8.0':
-    resolution: {integrity: sha512-WalB1USIpj65lgfXRfmZR2bhQxfFxPFcj8z+TbEgfQ4WcOM8+hf4Ee1Q5I4Idw17wEIWzw8T+axO5+J41JX7aA==}
+  '@backtickjs/jsx-solid@0.11.0':
+    resolution: {integrity: sha512-0kL+UBcIB7sLxpdpaQKlIgyvc/5IquQTGHsiUC6m2H6TMAlaK10bF2sXNvdOESENN3EFvqC/2VboNdJtlIHakQ==}
     peerDependencies:
       solid-js: ^1.9.14
 
-  '@backtickjs/language-plugin@0.8.0':
-    resolution: {integrity: sha512-7oHjcqWo3y0LlvTAM2vprxAfgvaQRy4uQutvoL8V/HEu3YbcYNRQUsje61RM9Cs25t8Zq8xZg7A1vBVzws1JWQ==}
+  '@backtickjs/language-plugin@0.11.0':
+    resolution: {integrity: sha512-sszWoryDPoVkX0quSG1qKw0nhjtkozOFVJK8eA8ci3Fb/Dr6rt7V5tDVMyPu3LHundCBYWzcg+X3A7+VfvHcvg==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/language-service@0.8.0':
-    resolution: {integrity: sha512-h9j9aiQqY9CXSK9q7YYTlAy7Fre/JUZt1chdCRsf6/bbpNTIC71JZLcD/OUsXKhpRxMG5BFDMozdTRbhJgxBrA==}
+  '@backtickjs/language-service@0.11.0':
+    resolution: {integrity: sha512-GP+akDKdbNrNDC0Bt61zJ14sHhNOf0NWgG9w4PMkHDEwwWtmomlaPr2HEYPpT5gb7+ZlLGPOhHil2SG37Vp4Ng==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/node-plugin@0.8.0':
-    resolution: {integrity: sha512-enZkzcPBh4OgIH0D5N6PkNc7ZnVyo9q683TkGpQ/80vFR8Zw60cdabNKUMfkDgnk2wCyfzQgKl3RjpyFbM+clQ==}
+  '@backtickjs/node-plugin@0.11.0':
+    resolution: {integrity: sha512-0oPC2Oy1CoEd/Zlx2QKbYDtKLE5Tgfw9pOyMd2mUntcAU4EHpkK83MPkeJ5+Ajknq9Gl/hHh8mkbq/p8gaeOrw==}
     engines: {node: '>=22.15'}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/prettier-plugin@0.8.0':
-    resolution: {integrity: sha512-xkNjF/kg7ZEif4WLvKJ6BvHCZWvAbRdlAQsk7yzIH1x8atnq4SsNifpBV5wf0ijYLVFKNSPrxMLw+dm7qHTjsA==}
+  '@backtickjs/prettier-plugin@0.11.0':
+    resolution: {integrity: sha512-wdFM0STiIySWFX7uZg36p5+wQciwvAqlcpo4wnC4pLtqTlOmZCfqrh1VzFCQicZlANE3T5GWUZIfydY9ih9kSA==}
     peerDependencies:
       prettier: ^3.0.0
       typescript: ^6.0.3
 
-  '@backtickjs/tsc@0.8.0':
-    resolution: {integrity: sha512-Eb3qfPwPFpZLxOodr0oR07WFwCtJlpI1Vh13Y1SjDPPjU+ksFEYB1no3PGVx+GSXaUjL10WylZy/08ugf+V5Cw==}
+  '@backtickjs/tsc@0.11.0':
+    resolution: {integrity: sha512-9p9hrO7h+Ayg5z8UjaL0qzyUrgRFI+aMrE1Q3ZJRM0/Slmy9Q8ErtKwc41uhr98uTbeJk5DfsoHtVhNt2TIIIQ==}
     hasBin: true
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/tspatch-plugin@0.8.0':
-    resolution: {integrity: sha512-JPyULywzC7YezLlMy5yXy8q0fqHrpJINNGuCgvScPkt0RFFigFSaC83lVSv9hMw/ZWrBWW2L59TJm0VL2jDRog==}
+  '@backtickjs/tspatch-plugin@0.11.0':
+    resolution: {integrity: sha512-bCpVi1J9vcl85wh0CzGhbCVSP3JGuFQz/p+pKt54fZv2bubwSKQ0zag3YYNW20BHFvkjVMc7Blbzn++Gz5dnpQ==}
     peerDependencies:
       ts-patch: ^4.0.1
       typescript: ^6.0.3
@@ -710,69 +710,69 @@ snapshots:
       '@babel/helper-string-parser': 7.29.14
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@backtickjs/bundler@0.8.0(typescript@6.0.3)':
+  '@backtickjs/bundler@0.11.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/core': 0.8.0(typescript@6.0.3)
+      '@backtickjs/core': 0.11.0(typescript@6.0.3)
       semver: 7.8.6
     transitivePeerDependencies:
       - typescript
 
-  '@backtickjs/compiler@0.8.0(typescript@6.0.3)':
+  '@backtickjs/compiler@0.11.0(typescript@6.0.3)':
     dependencies:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/trace-mapping': 0.3.31
       typescript: 6.0.3
 
-  '@backtickjs/core@0.8.0(typescript@6.0.3)':
+  '@backtickjs/core@0.11.0(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
-  '@backtickjs/jsx-solid@0.8.0(solid-js@1.9.17)(typescript@6.0.3)':
+  '@backtickjs/jsx-solid@0.11.0(solid-js@1.9.17)(typescript@6.0.3)':
     dependencies:
       '@babel/core': 7.29.13
-      '@backtickjs/core': 0.8.0(typescript@6.0.3)
+      '@backtickjs/core': 0.11.0(typescript@6.0.3)
       babel-preset-solid: 1.9.12(@babel/core@7.29.13)(solid-js@1.9.17)
       solid-js: 1.9.17
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@backtickjs/language-plugin@0.8.0(typescript@6.0.3)':
+  '@backtickjs/language-plugin@0.11.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
       '@volar/language-core': 2.4.31
       typescript: 6.0.3
 
-  '@backtickjs/language-service@0.8.0(typescript@6.0.3)':
+  '@backtickjs/language-service@0.11.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
-      '@backtickjs/language-plugin': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
+      '@backtickjs/language-plugin': 0.11.0(typescript@6.0.3)
       '@volar/language-core': 2.4.31
       typescript: 6.0.3
 
-  '@backtickjs/node-plugin@0.8.0(typescript@6.0.3)':
+  '@backtickjs/node-plugin@0.11.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@backtickjs/prettier-plugin@0.8.0(prettier@3.10.1)(typescript@6.0.3)':
+  '@backtickjs/prettier-plugin@0.11.0(prettier@3.10.1)(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
       prettier: 3.10.1
       typescript: 6.0.3
 
-  '@backtickjs/tsc@0.8.0(typescript@6.0.3)':
+  '@backtickjs/tsc@0.11.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
-      '@backtickjs/language-plugin': 0.8.0(typescript@6.0.3)
-      '@backtickjs/language-service': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
+      '@backtickjs/language-plugin': 0.11.0(typescript@6.0.3)
+      '@backtickjs/language-service': 0.11.0(typescript@6.0.3)
       '@volar/typescript': 2.4.31(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@backtickjs/tspatch-plugin@0.8.0(ts-patch@4.0.1)(typescript@6.0.3)':
+  '@backtickjs/tspatch-plugin@0.11.0(ts-patch@4.0.1)(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.8.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.11.0(typescript@6.0.3)
       ts-patch: 4.0.1
       typescript: 6.0.3
 

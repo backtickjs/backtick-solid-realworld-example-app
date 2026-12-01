@@ -43,7 +43,7 @@ export async function toHtml(element: JSX.Element): Promise<string> {
     <script type="importmap">
       {
         "imports": {
-          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.8.0/+esm",
+          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.11.0/+esm",
           "solid-js": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/dist/solid.min.js",
           "solid-js/web": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/web/dist/web.min.js"
         }
@@ -66,6 +66,10 @@ export async function toHtml(element: JSX.Element): Promise<string> {
       const runtime = createRuntime({
         moduleMap,
         installedPackages: { "solid-js": "1.9.17" },
+        load: async (input, init, runtime) => {
+          const response = await runtime.fetch(input, init);
+          return runtime.exec(await response.text());
+        },
       });
       const page = await runtime.exec(
         document.getElementById("bundle").textContent,
