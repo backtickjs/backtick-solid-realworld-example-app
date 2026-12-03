@@ -1,4 +1,4 @@
-import { bundler } from "@backtickjs/bundler";
+import { build } from "@backtickjs/bundler";
 import { cs } from "@backtickjs/core";
 import type { JSX } from "@backtickjs/jsx-solid/jsx-runtime";
 
@@ -18,10 +18,11 @@ const development = process.env.NODE_ENV !== "production";
 // shared theme grows to keep the footer at the bottom.
 export async function toHtml(element: JSX.Element): Promise<string> {
   const page = cs`() => $element`;
-  const bundle = await bundler.build({ input: page, modules });
   // In development, a map back to the files you wrote, for the browser's
   // devtools.
-  const { code } = bundle.generate({
+  const { code } = await build({
+    input: page,
+    modules,
     sourcemap: development ? "inline" : false,
   });
 
@@ -43,7 +44,7 @@ export async function toHtml(element: JSX.Element): Promise<string> {
     <script type="importmap">
       {
         "imports": {
-          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.11.0/+esm",
+          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.12.0/+esm",
           "solid-js": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/dist/solid.min.js",
           "solid-js/web": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/web/dist/web.min.js"
         }
@@ -65,10 +66,6 @@ export async function toHtml(element: JSX.Element): Promise<string> {
         },
         installedPackages: {
           "solid-js": "1.9.17",
-        },
-        load: async (input, init, runtime) => {
-          const response = await runtime.fetch(input, init);
-          return runtime.exec(await response.text());
         },
       });
 
