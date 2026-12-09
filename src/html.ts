@@ -69,11 +69,9 @@ export async function toHtml(element: JSX.Element): Promise<string> {
         },
       });
 
-      const bundle = document.getElementById("bundle");
-      const page = await runtime.exec(bundle.textContent);
-
-      const app = document.querySelector("app-root");
-      SolidWeb.render(page, app);
+      const bundle = document.getElementById("bundle").textContent;
+      const page = runtime.exec(bundle);
+      SolidWeb.render(page, document.querySelector("app-root"));
     </script>
   </body>
 </html>`;
