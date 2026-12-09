@@ -9,17 +9,17 @@ importers:
   .:
     dependencies:
       '@backtickjs/bundler':
-        specifier: 0.12.0
-        version: 0.12.0(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(typescript@6.0.3)
       '@backtickjs/core':
-        specifier: 0.12.0
-        version: 0.12.0(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(typescript@6.0.3)
       '@backtickjs/jsx-solid':
-        specifier: 0.12.0
-        version: 0.12.0(solid-js@1.9.17)(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(solid-js@1.9.17)(supports-color@7.2.0)(typescript@6.0.3)
       '@backtickjs/node-plugin':
-        specifier: 0.12.0
-        version: 0.12.0(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(typescript@6.0.3)
       '@hono/node-server':
         specifier: ^2.1.4
         version: 2.1.9(hono@4.13.19)
@@ -43,14 +43,14 @@ importers:
         version: 6.0.3
     devDependencies:
       '@backtickjs/prettier-plugin':
-        specifier: 0.12.0
-        version: 0.12.0(prettier@3.10.1)(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(prettier@3.10.1)(typescript@6.0.3)
       '@backtickjs/tsc':
-        specifier: 0.12.0
-        version: 0.12.0(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(typescript@6.0.3)
       '@backtickjs/tspatch-plugin':
-        specifier: 0.12.0
-        version: 0.12.0(ts-patch@4.0.1)(typescript@6.0.3)
+        specifier: 0.13.0
+        version: 0.13.0(ts-patch@4.0.1)(typescript@6.0.3)
       '@playwright/test':
         specifier: 1.64.1
         version: 1.64.1
@@ -150,55 +150,55 @@ packages:
     resolution: {integrity: sha512-UjI/dKmwJwT9pOszJitq2G6EObZPnsZUfdCr92z2TlF3EZK9J3EdfOKUrCzHl6wFthbzwhzl1Soc/UIwxRiq6w==}
     engines: {node: '>=6.9.0'}
 
-  '@backtickjs/bundler@0.12.0':
-    resolution: {integrity: sha512-1XYcd2W1RpoZNUwSGePpFuOwJt6jo/hWKd+hrD8RJ9reNf0myWx+e/s4clUk40mFScYnNQSRWgkoJtMuTqDWBQ==}
+  '@backtickjs/bundler@0.13.0':
+    resolution: {integrity: sha512-m+dtvIyd+0kTH9VkUlD1BK4OPIRXmZcNA/r9gv443WL6nGGekicuJDpaK4JQEruH8ddaOX9WkePTmAUm+5CImQ==}
 
-  '@backtickjs/compiler@0.12.0':
-    resolution: {integrity: sha512-Ri7vmIwsINR0Witan5T9nGqHUSgDnYae4iEpRsbzs1K3gnztVCm6UDNM5JMuaG+7e9KUuKnv/xpL+j+/S1jfkQ==}
+  '@backtickjs/compiler@0.13.0':
+    resolution: {integrity: sha512-imot+Q8Gn9te6kl+mRFcjZx3All/FK1SD1ZfIfWa2HlCb6CCKZSSv+h0fn8Xi9TIzhB8P/uW6oXB239kEsjc/w==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/core@0.12.0':
-    resolution: {integrity: sha512-JXZ5WHlM0kKuO6P3OeE2omrxwLWHQnPrHMG1lgrabimBrP08XRX8aGqQIWMHL+v2QLgg80atjopQCADKeuszxQ==}
+  '@backtickjs/core@0.13.0':
+    resolution: {integrity: sha512-hOE5/EgU3lbTg1BI6Hbx6scg+gVHdoxJoU1oWCHx9DZToESsmeM4urEKIy84gR6oWCOFx2WlEPq6xI6acvG7sw==}
     hasBin: true
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/jsx-solid@0.12.0':
-    resolution: {integrity: sha512-dzZsy50+NXimreVF1s8slLSrpm+6D18SZ0CqaY69Vr69JGStmkQrmTNkmeJA6qRjy8zk+9zo7fgFegoE7joCeQ==}
+  '@backtickjs/jsx-solid@0.13.0':
+    resolution: {integrity: sha512-OEQ9GbeGiXqJpWgSLHi0zLBCu0Ncnq21Wydr4OGnEuIceo3nVQ1SbCiu3zilGl2HkLYITkSetFiAYnaiBhlD6Q==}
     peerDependencies:
       solid-js: ^1.9.14
 
-  '@backtickjs/language-plugin@0.12.0':
-    resolution: {integrity: sha512-v5jF6Vc1DS9w0GOxsQxCAID4GQ5oBeeBLW+gcTzLS2qQ2ohVkOmTnWDRWW6FSTwh9e3zNgfThCGBeuhN+QIoOQ==}
+  '@backtickjs/language-plugin@0.13.0':
+    resolution: {integrity: sha512-cIFw392QIeCQcir7MkEq5r9KX671IZfhVk/MqRVWrpopJVomGBmxXN6YnbRuLJLrxB8b3z16OsYM3BJo+qxtpg==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/language-service@0.12.0':
-    resolution: {integrity: sha512-MQ7sAoBebBiDHONCt0/l9p39OXtKQcljLKH9d1W0Q9RCBrlCn1+n2GIRoS1btBFnHI6k6zHCBXYP5qnsFovRbg==}
+  '@backtickjs/language-service@0.13.0':
+    resolution: {integrity: sha512-L7pVR6+uSbro1r7JgeiaFSHUmTThRR+AvnKW6yBK/kdU4GnmAg8tvTX5JdPzPRg8F6aTCtv8T8hlztjlbC3jrg==}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/node-plugin@0.12.0':
-    resolution: {integrity: sha512-IB0Dbd7pn57Uyvhl78VtQybiFBQr+mf/p9BIztsfgMTojsVzl35hr6S+y/+mRMz36aCFx7bN6JFu/IVv5DO/wQ==}
+  '@backtickjs/node-plugin@0.13.0':
+    resolution: {integrity: sha512-a9J2oBVtKpUpnYCOFiwOiBB+zznJynqwtpyp2VMiyJ7iM/o126sTwnCeLckJaoaygHXeFyp4GXQrOlt5A1s4bQ==}
     engines: {node: '>=22.15'}
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/prettier-plugin@0.12.0':
-    resolution: {integrity: sha512-RWdLq5GwjPjmLem3pd6b/Z861xRCLrQEjGwsNJxZnA85WoiVf4Wxg+oCQsfgKe4k8EO8/Hyb7VuGU5Smkf/1SA==}
+  '@backtickjs/prettier-plugin@0.13.0':
+    resolution: {integrity: sha512-HgtNdlmz7rlsDOJ9ZntwW6j5z3ytvrRWrLpYNokCiVHeLYsMtkNkoOo0UNFqfl/YdH1+QFvlcL+YAhGtfHKTEw==}
     peerDependencies:
       prettier: ^3.0.0
       typescript: ^6.0.3
 
-  '@backtickjs/tsc@0.12.0':
-    resolution: {integrity: sha512-15LhGbgfbeyD5GBu5sJuc7DoYlzBU8JHMtxxfBRty7lWka40eaqEguUuejTIwHjtyIr9dfRCaLRazxEiVubz+w==}
+  '@backtickjs/tsc@0.13.0':
+    resolution: {integrity: sha512-qL2WHe1uYo1/npwf+J82Ly5dKomlsHcuJ0sBgankif2FBTfNp7knr3dZasRX63quc5Tn/LAvbqDL1OBYGzJ1PQ==}
     hasBin: true
     peerDependencies:
       typescript: ^6.0.3
 
-  '@backtickjs/tspatch-plugin@0.12.0':
-    resolution: {integrity: sha512-f1WAfkpoSrijqJ9yum4ct5T5ddRxxV6LHIGPwMjT7IEupVekVdKH5OL/62Xdet1GDA1W8luJ4tf0PwRcwnfpFQ==}
+  '@backtickjs/tspatch-plugin@0.13.0':
+    resolution: {integrity: sha512-1itk4sVwNHOJNLt3BbtJJOHZ8r5K3KWIwLaUD2/nFUc35UzPWW20KHgqxZ3YacglS9DI1mejOcg5CUVX3OOA6w==}
     peerDependencies:
       ts-patch: ^4.0.1
       typescript: ^6.0.3
@@ -607,20 +607,20 @@ snapshots:
 
   '@babel/compat-data@7.29.7': {}
 
-  '@babel/core@7.29.13':
+  '@babel/core@7.29.13(supports-color@7.2.0)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.14
       '@babel/helper-compilation-targets': 7.29.13
-      '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.13)
+      '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/helpers': 7.29.14
       '@babel/parser': 7.29.14
       '@babel/template': 7.29.7
-      '@babel/traverse': 7.29.14
+      '@babel/traverse': 7.29.14(supports-color@7.2.0)
       '@babel/types': 7.29.14
       '@jridgewell/remapping': 2.3.5
       convert-source-map: 2.0.0
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       gensync: 1.0.0-beta.2
       json5: 2.2.3
       semver: 6.3.2
@@ -649,19 +649,19 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.14
 
-  '@babel/helper-module-imports@7.29.7':
+  '@babel/helper-module-imports@7.29.7(supports-color@7.2.0)':
     dependencies:
-      '@babel/traverse': 7.29.14
+      '@babel/traverse': 7.29.14(supports-color@7.2.0)
       '@babel/types': 7.29.14
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.29.14(@babel/core@7.29.13)':
+  '@babel/helper-module-transforms@7.29.14(@babel/core@7.29.13(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@babel/core': 7.29.13
-      '@babel/helper-module-imports': 7.29.7
+      '@babel/core': 7.29.13(supports-color@7.2.0)
+      '@babel/helper-module-imports': 7.29.7(supports-color@7.2.0)
       '@babel/helper-validator-identifier': 7.29.7
-      '@babel/traverse': 7.29.14
+      '@babel/traverse': 7.29.14(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -682,9 +682,9 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.14
 
-  '@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13)':
+  '@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@7.2.0))':
     dependencies:
-      '@babel/core': 7.29.13
+      '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/helper-plugin-utils': 7.29.7
 
   '@babel/template@7.29.7':
@@ -693,7 +693,7 @@ snapshots:
       '@babel/parser': 7.29.14
       '@babel/types': 7.29.14
 
-  '@babel/traverse@7.29.14':
+  '@babel/traverse@7.29.14(supports-color@7.2.0)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.14
@@ -701,7 +701,7 @@ snapshots:
       '@babel/parser': 7.29.14
       '@babel/template': 7.29.7
       '@babel/types': 7.29.14
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -710,69 +710,69 @@ snapshots:
       '@babel/helper-string-parser': 7.29.14
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@backtickjs/bundler@0.12.0(typescript@6.0.3)':
+  '@backtickjs/bundler@0.13.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/core': 0.12.0(typescript@6.0.3)
+      '@backtickjs/core': 0.13.0(typescript@6.0.3)
       semver: 7.8.6
     transitivePeerDependencies:
       - typescript
 
-  '@backtickjs/compiler@0.12.0(typescript@6.0.3)':
+  '@backtickjs/compiler@0.13.0(typescript@6.0.3)':
     dependencies:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/trace-mapping': 0.3.31
       typescript: 6.0.3
 
-  '@backtickjs/core@0.12.0(typescript@6.0.3)':
+  '@backtickjs/core@0.13.0(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
-  '@backtickjs/jsx-solid@0.12.0(solid-js@1.9.17)(typescript@6.0.3)':
+  '@backtickjs/jsx-solid@0.13.0(solid-js@1.9.17)(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
-      '@babel/core': 7.29.13
-      '@backtickjs/core': 0.12.0(typescript@6.0.3)
-      babel-preset-solid: 1.9.12(@babel/core@7.29.13)(solid-js@1.9.17)
+      '@babel/core': 7.29.13(supports-color@7.2.0)
+      '@backtickjs/core': 0.13.0(typescript@6.0.3)
+      babel-preset-solid: 1.9.12(@babel/core@7.29.13(supports-color@7.2.0))(solid-js@1.9.17)
       solid-js: 1.9.17
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@backtickjs/language-plugin@0.12.0(typescript@6.0.3)':
+  '@backtickjs/language-plugin@0.13.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
       '@volar/language-core': 2.4.31
       typescript: 6.0.3
 
-  '@backtickjs/language-service@0.12.0(typescript@6.0.3)':
+  '@backtickjs/language-service@0.13.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
-      '@backtickjs/language-plugin': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
+      '@backtickjs/language-plugin': 0.13.0(typescript@6.0.3)
       '@volar/language-core': 2.4.31
       typescript: 6.0.3
 
-  '@backtickjs/node-plugin@0.12.0(typescript@6.0.3)':
+  '@backtickjs/node-plugin@0.13.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@backtickjs/prettier-plugin@0.12.0(prettier@3.10.1)(typescript@6.0.3)':
+  '@backtickjs/prettier-plugin@0.13.0(prettier@3.10.1)(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
       prettier: 3.10.1
       typescript: 6.0.3
 
-  '@backtickjs/tsc@0.12.0(typescript@6.0.3)':
+  '@backtickjs/tsc@0.13.0(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
-      '@backtickjs/language-plugin': 0.12.0(typescript@6.0.3)
-      '@backtickjs/language-service': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
+      '@backtickjs/language-plugin': 0.13.0(typescript@6.0.3)
+      '@backtickjs/language-service': 0.13.0(typescript@6.0.3)
       '@volar/typescript': 2.4.31(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@backtickjs/tspatch-plugin@0.12.0(ts-patch@4.0.1)(typescript@6.0.3)':
+  '@backtickjs/tspatch-plugin@0.13.0(ts-patch@4.0.1)(typescript@6.0.3)':
     dependencies:
-      '@backtickjs/compiler': 0.12.0(typescript@6.0.3)
+      '@backtickjs/compiler': 0.13.0(typescript@6.0.3)
       ts-patch: 4.0.1
       typescript: 6.0.3
 
@@ -841,19 +841,19 @@ snapshots:
     dependencies:
       color-convert: 2.0.1
 
-  babel-plugin-jsx-dom-expressions@0.40.14(@babel/core@7.29.13):
+  babel-plugin-jsx-dom-expressions@0.40.14(@babel/core@7.29.13(supports-color@7.2.0)):
     dependencies:
-      '@babel/core': 7.29.13
+      '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/helper-module-imports': 7.18.6
-      '@babel/plugin-syntax-jsx': 7.29.7(@babel/core@7.29.13)
+      '@babel/plugin-syntax-jsx': 7.29.7(@babel/core@7.29.13(supports-color@7.2.0))
       '@babel/types': 7.29.14
       html-entities: 2.3.3
       parse5: 7.3.0
 
-  babel-preset-solid@1.9.12(@babel/core@7.29.13)(solid-js@1.9.17):
+  babel-preset-solid@1.9.12(@babel/core@7.29.13(supports-color@7.2.0))(solid-js@1.9.17):
     dependencies:
-      '@babel/core': 7.29.13
-      babel-plugin-jsx-dom-expressions: 0.40.14(@babel/core@7.29.13)
+      '@babel/core': 7.29.13(supports-color@7.2.0)
+      babel-plugin-jsx-dom-expressions: 0.40.14(@babel/core@7.29.13(supports-color@7.2.0))
     optionalDependencies:
       solid-js: 1.9.17
 
@@ -884,9 +884,11 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  debug@4.4.3:
+  debug@4.4.3(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   deepmerge@4.3.1: {}
 
