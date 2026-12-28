@@ -1,8 +1,11 @@
-import { cs, type Client } from "@backtickjs/core";
+import { prelude, type Client } from "@backtickjs/core";
 import type { JSX } from "@backtickjs/jsx-solid/jsx-runtime";
-import { For, Show } from "solid-js" with { backtick: "client" };
 import type { ArticleSummary } from "../api/types.js";
 import { avatarOf, formatDate } from "../format.js";
+
+const cs = prelude`
+  import { For, Show } from "solid-js";
+`;
 
 export const PAGE_SIZE = 10;
 
@@ -101,18 +104,18 @@ function ArticlePreview({ article }: { article: ArticleSummary }) {
 // An article's tags, as previews and the article page show them.
 export const TagList = cs`(props: { tags: string[] }) => (
   <ul class="tag-list">
-    <$For each={props.tags}>
+    <For each={props.tags}>
       {(tag) => <li class="tag-default tag-pill tag-outline">{tag}</li>}
-    </$For>
+    </For>
   </ul>
 )`;
 
 // Links to every page, when there's more than one: `hrefs` holds each page's,
 // in order, and `page` is this one, counted from 1.
 const Pagination = cs`(props: { hrefs: string[]; page: number }) => (
-  <$Show when={props.hrefs.length > 1}>
+  <Show when={props.hrefs.length > 1}>
     <ul class="pagination">
-      <$For each={props.hrefs}>
+      <For each={props.hrefs}>
         {(href, i) => (
           <li class={i() + 1 === props.page ? "page-item active" : "page-item"}>
             <a class="page-link" href={href}>
@@ -120,7 +123,7 @@ const Pagination = cs`(props: { hrefs: string[]; page: number }) => (
             </a>
           </li>
         )}
-      </$For>
+      </For>
     </ul>
-  </$Show>
+  </Show>
 )`;

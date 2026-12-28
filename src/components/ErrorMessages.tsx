@@ -1,6 +1,9 @@
-import { cs } from "@backtickjs/core";
-import { For, Show } from "solid-js" with { backtick: "client" };
+import { prelude } from "@backtickjs/core";
 import type { Errors } from "../api/types.js";
+
+const cs = prelude`
+  import { For, Show } from "solid-js";
+`;
 
 // What the API refused, one line per message: "email is invalid".
 export const ErrorMessages = cs`(props: { errors?: Errors }) => {
@@ -8,10 +11,10 @@ export const ErrorMessages = cs`(props: { errors?: Errors }) => {
     ([field, messages]) => messages.map((message) => field + " " + message),
   );
   return (
-    <$Show when={lines.length > 0}>
+    <Show when={lines.length > 0}>
       <ul class="error-messages">
-        <$For each={lines}>{(line) => <li>{line}</li>}</$For>
+        <For each={lines}>{(line) => <li>{line}</li>}</For>
       </ul>
-    </$Show>
+    </Show>
   );
 }`;
