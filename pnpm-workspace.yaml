@@ -1,11 +1,3 @@
+# pnpm holds back versions published within its minimum release age.
 minimumReleaseAgeExclude:
-  - "@backtickjs/bundler@0.14.1"
-  - "@backtickjs/compiler@0.14.1"
-  - "@backtickjs/core@0.14.1"
-  - "@backtickjs/jsx-solid@0.14.1"
-  - "@backtickjs/language-plugin@0.14.1"
-  - "@backtickjs/language-service@0.14.1"
-  - "@backtickjs/node-plugin@0.14.1"
-  - "@backtickjs/prettier-plugin@0.14.1"
-  - "@backtickjs/tsc@0.14.1"
-  - "@backtickjs/tspatch-plugin@0.14.1"
+  - "@backtickjs/*"

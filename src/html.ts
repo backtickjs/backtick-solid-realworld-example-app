@@ -44,7 +44,7 @@ export async function toHtml(element: JSX.Element): Promise<string> {
     <script type="importmap">
       {
         "imports": {
-          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.14.1/+esm",
+          "@backtickjs/core": "https://cdn.jsdelivr.net/npm/@backtickjs/core@0.14.3/+esm",
           "solid-js": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/dist/solid.min.js",
           "solid-js/web": "https://cdn.jsdelivr.net/npm/solid-js@1.9.17/web/dist/web.min.js"
         }
